@@ -1,0 +1,30 @@
+# 忽略模型权重文件
+*.pt
+*.pth
+
+# 忽略训练日志和结果
+runs/
+weights/
+
+# 忽略虚拟环境
+venv/
+.env/
+*.egg-info/
+
+# 忽略临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# 忽略CSV文件（如果不需要上传）
+# submission.csv
+
+# 忽略日志文件
+*.log
