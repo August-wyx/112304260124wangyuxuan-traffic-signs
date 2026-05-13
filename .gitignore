@@ -3,7 +3,7 @@
 *.pth
 
 # 忽略训练日志和结果
-runs/
+# runs/
 weights/
 
 # 忽略虚拟环境
